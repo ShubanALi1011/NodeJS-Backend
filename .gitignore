@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+*.env
+!/example.env
+
+# Day-002 is an independent Git repository; keep it out of this repository.
+/Day-002/
+
+# Build output and caches
+dist/
+**/dist/
+build/
+coverage/
+.cache/
+.parcel-cache/
+
+# Runtime data and logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+pids/
+*.pid
+*.pid.lock
+
+# Temporary uploaded files (retain directory placeholders)
+**/public/temp/**
+!**/public/temp/.gitkeep
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
